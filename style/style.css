@@ -1,0 +1,43 @@
+.department-badge {
+    background-color: #ccff99;
+    color: #333;
+    border-radius: 12px;
+    padding: 4px 10px;
+    font-size: 0.85rem;
+}
+.table-box th {
+    background-color: #606162 !important;
+    color: white; 
+}
+.custom-table th,
+.custom-table td {
+    border-top: 1px solid #dee2e6; 
+}
+
+.custom-table thead th {
+    border-top: none; 
+}
+
+.custom-table td {
+    border-left: none;
+    border-right: none; 
+}
+.btn-adduser,
+.btn-adduser:hover,
+.btn-adduser:focus,
+.btn-adduser:active {
+        background: #6f9f2b;
+        color: white;
+        border: none;
+}
+.btn-search,
+.btn-search:hover,
+.btn-search:focus,
+.btn-search:active{
+    border: 1px solid #333;
+        border-radius: 10px;
+        
+}
+
+/* form */
+

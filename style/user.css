@@ -1,0 +1,60 @@
+/* Form Container */
+.form-container {
+    max-width: 800px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Profile Images */
+.profile-img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Profile Image Container - Desktop */
+.profile-image-container {
+    display: flex;
+    gap: 2rem; /* Adjust gap as needed */
+}
+
+/* Mobile-specific adjustments */
+@media (max-width: 767.98px) {
+    .form-label {
+        margin-bottom: 0.25rem;
+    }
+    
+    /* Ensure proper spacing between stacked elements */
+    .row {
+        margin-bottom: 1rem;
+    }
+    
+    /* Adjust button layout on mobile */
+    .d-flex.justify-content-between {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .d-flex.justify-content-between > div {
+        display: flex;
+        gap: 0.5rem;
+        justify-content: flex-end;
+    }
+
+    /* Profile Images Grid for Mobile */
+    .profile-image-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+
+    .profile-image-container label {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Payroll Form</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./style/user.css">
+</head>
+
+<body class="bg-light">
+    <header class="bg-light py-3 shadow-sm">
+        <div class="container d-flex align-items-center">
+            <img src="./images/Screenshot 2025-08-12 160233.png" alt="Logo" class="me-2" style="height: 60px;">
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="form-container">
+            <h4 class="mb-4 text-center fw-bold">Employee Payroll Form</h4>
+
+            <form id="employeeForm">
+                <!-- Name -->
+                <div class="mb-3 row align-items-center">
+                    <label class="col-sm-3 col-form-label">Name</label>
+                    <div class="col-sm-9">
+                        <input type="text" id="name" class="form-control" required placeholder="Enter name">
+                    </div>
+                </div>
+
+                <!-- Profile Image -->
+                <div class="mb-3 row">
+                    <label class="col-sm-3 col-form-label">Profile image</label>
+                    <div class="col-sm-9 profile-image-container">
+                        <label><input type="radio" name="profile" value="./images/woman.jpeg"><img
+                                src="./images/woman.jpeg" class="profile-img"></label>
+                        <label><input type="radio" name="profile" value="./images/man.png"><img src="./images/man.png"
+                                class="profile-img"></label>
+                        <label><input type="radio" name="profile" value="./images/male.jpeg"><img
+                                src="./images/male.jpeg" class="profile-img"></label>
+                        <label><input type="radio" name="profile" value="./images/female.png"><img
+                                src="./images/female.png" class="profile-img"></label>
+                    </div>
+                </div>
+
+                <!-- Gender -->
+                <div class="mb-3 row align-items-center">
+                    <label class="col-sm-3 col-form-label">Gender</label>
+                    <div class="col-sm-9">
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="gender" value="Male" required>
+                            <label class="form-check-label">Male</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="gender" value="Female" required>
+                            <label class="form-check-label">Female</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Department -->
+                <div class="mb-3 row">
+                    <label class="col-sm-3 col-form-label">Department</label>
+                    <div class="col-sm-9 d-flex flex-wrap gap-3">
+                        <div class="form-check"><input class="form-check-input dept" type="checkbox" value="HR"> HR
+                        </div>
+                        <div class="form-check"><input class="form-check-input dept" type="checkbox" value="Sales">
+                            Sales</div>
+                        <div class="form-check"><input class="form-check-input dept" type="checkbox" value="Finance">
+                            Finance</div>
+                        <div class="form-check"><input class="form-check-input dept" type="checkbox" value="Engineer">
+                            Engineer</div>
+                        <div class="form-check"><input class="form-check-input dept" type="checkbox" value="Others">
+                            Others</div>
+                    </div>
+                </div>
+
+                <!-- Salary -->
+                <div class="mb-3 row align-items-center">
+                    <label class="col-sm-3 col-form-label">Salary</label>
+                    <div class="col-sm-5">
+                        <select id="salary" class="form-select" required>
+                            <option value="">Select Salary</option>
+                            <option>₹ 10,000</option>
+                            <option>₹ 20,000</option>
+                            <option>₹ 30,000</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Start Date -->
+                <div class="mb-3 row">
+                    <label class="col-sm-3 col-form-label">Start Date</label>
+                    <div class="col-sm-9">
+                        <div class="row g-2">
+                            <div class="col">
+                                <select id="daySelect" class="form-select" required>
+                                    <option value="">Day</option>
+                                </select>
+                            </div>
+                            <div class="col">
+                                <select id="monthSelect" class="form-select" required>
+                                    <option value="">Month</option>
+                                </select>
+                            </div>
+                            <div class="col">
+                                <select id="yearSelect" class="form-select" required>
+                                    <option value="">Year</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Notes -->
+                <div class="mb-3 row">
+                    <label class="col-sm-3 col-form-label">Notes</label>
+                    <div class="col-sm-9">
+                        <textarea id="notes" class="form-control" rows="3"></textarea>
+                    </div>
+                </div>
+
+                <!-- Buttons -->
+                <div class="row mt-4">
+                    <div class="col-sm-3"></div>
+                    <div class="col-sm-9 d-flex justify-content-between">
+                        <a href="index.html" class="btn btn-secondary">Cancel</a>
+                        <div>
+                            <button type="submit" class="btn btn-primary">Submit</button>
+                            <button type="reset" class="btn btn-outline-secondary ms-2">Reset</button>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="./script/script.js"></script>
+</body>
+
+</html>
